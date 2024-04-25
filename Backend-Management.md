@@ -7,6 +7,7 @@ To gather valuable insights into user behavior, we employ a comprehensive data t
 # Metrics
 We measured a multitude of metrics that include:
 * Adoption Rate (%)
+* * test
 * Error Rate (%)
 * Net Promoter Score
 * Session Length
