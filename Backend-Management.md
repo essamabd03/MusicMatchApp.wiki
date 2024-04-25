@@ -7,10 +7,14 @@ To gather valuable insights into user behavior, we employ a comprehensive data t
 # Metrics
 We measured a multitude of metrics that include:
 * Adoption Rate (%)
-* * test
+  * How many users use our application on a daily basis
 * Error Rate (%)
+  * How often a user may come across an error when running the application
 * Net Promoter Score
+  * What rating the user gives the application
 * Session Length
+  * How long a user has spent on the application
 * Daily Active Users
+  * How many users we see on a daily basis
 ***
 # Other Uses
