@@ -1,10 +1,15 @@
 # What We Use
-
+In our app's backend, we use Google Firebase for managing data, user authentication, and testing. Firebase's Realtime Database keeps our data synced in real-time, making sure everyone sees the latest updates instantly. Its Authentication feature helps keep our users' accounts secure. We also use Firebase Test Lab to test our app across different devices, ensuring it works smoothly for everyone. With Firebase, we manage our backend efficiently, keep things secure, and make sure our app runs smoothly.
 ***
 # How We Collect Data
-
+To gather valuable insights into user behavior, we employ a comprehensive data tracking system that records various metrics throughout the user journey. This includes tracking session length to understand user engagement duration, monitoring task success to gauge user interaction efficacy, and analyzing login frequency to measure adoption rates. Additionally, we keep tabs on the last login timestamp to assess retention rates and monitor daily active users to understand overall app usage trends. Furthermore, we collect user ratings and Net Promoter Score (NPS) feedback to gauge user satisfaction and identify areas for improvement. By meticulously tracking these metrics, we gain a holistic understanding of user behavior, allowing us to make data-driven decisions to enhance the user experience and optimize app performance.
 ***
 # Metrics
-
+We measured a multitude of metrics that include:
+* Adoption Rate (%)
+* Error Rate (%)
+* Net Promoter Score
+* Session Length
+* Daily Active Users
 ***
 # Other Uses
