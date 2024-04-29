@@ -5,5 +5,8 @@ Among the first things you'll need to do when running our application is to sign
 3. Upon verifying your email, you will then go to the login page and enter the correct credentials (if it has not already auto-filled).
 4. Congratulations you have managed to successfully authenticate with us!
 
+If you have faced any errors please refer to the end of this wiki page to remedy the issue
+
 # Navigating the Application
 [To be done]
+
