@@ -3,8 +3,7 @@ In our app's backend, we use Google Firebase for managing data, user authenticat
 ***
 # How It Works
 "In our backend system, we gather information from the front end of our app. This includes how users log in and prove who they are using services like Firebase or Google Cloud Console. We also collect any data they share within the app, like posts, messages, or pictures and any requests they make to receive information from other users. Essentially, we're like the central hub that collects, organizes, and manages all the information that flows between users and our app.
-
-
+![Diagram](C:\Users\cadyc\Downloads\Diagram.png)
 ***
 
 # How We Collect Data
