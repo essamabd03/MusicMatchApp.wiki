@@ -8,4 +8,4 @@ Our Music Match app was developed and created through the Thunkable mobile app d
 # What is the goal of Music Match?
 To allow the user experience to be superb, we wish for users to connect with others with either the same or differing music tastes. We also believe it to be prudent that the user is recommended songs according to the type of music the enjoy most.
 
-To know more on how our app functions, check the page
+To know more on how our app functions, check the !(Back-end)[https://github.com/essamabd03/MusicMatchApp/wiki/Backend-Management] page
