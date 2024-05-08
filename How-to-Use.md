@@ -42,6 +42,7 @@ Getting to the profile page is simple. Once logged in, navigate to the tab at th
 * Profile image
 * Bio
 * Favorite Song
+
 To edit each of these you will need to click the edit profile button under the profile picture. Once its clicked you can edit each field. Make sure to click save at the bottom before exiting.
 
 ![image](https://github.com/essamabd03/MusicMatchApp/assets/98487278/8433e2ac-f706-49bb-b252-e4f10ddbd283)
