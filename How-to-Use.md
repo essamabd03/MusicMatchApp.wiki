@@ -11,7 +11,8 @@ If you have faced any errors please refer to the end of this wiki page to remedy
 ## Creating a post
 ### There are two ways of accessing the page to create a post
 1. Once logged in, you will be sent to the homepage. From here, you can click on the share button.
-[[C:\Users\jlaws\OneDrive\Pictures\homepage1.jpg]]
+![homepage1](https://github.com/essamabd03/MusicMatchApp/assets/98487278/f1262b95-9618-4f2b-9e9a-3e20875ecf65)
+
 2. After logging in, you can click on social tab at the bottom.
 ### Inputting the post and uploading it
 Once you have navigated to the screen to create a public post, you simply need to enter anything in the text box. Once you have entered what you want to share, you hit the "Post" button at the bottom which shares it publicly.
