@@ -22,5 +22,7 @@ Once you have navigated to the screen to create a public post, you simply need t
 ### Navigating to view posts using two methods
 1. From the screen you created a post on, you can click on the "View Posts" tab on the bottom.
 2. If you just logged in, you can click on the view posts button on the homepage.
+![view1](https://github.com/essamabd03/MusicMatchApp/assets/98487278/ee42ba22-1205-4c16-8565-7978b414a1ac)
+
 ### Looking through posts
 Once you get to the social screen, it will present you with the posts made by other users and yours. If no posts were made, nothing will appear. If there is more than one post, you can use the previous and next buttons to look through them.
