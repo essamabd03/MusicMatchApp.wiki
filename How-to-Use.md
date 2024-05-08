@@ -8,5 +8,6 @@ Among the first things you'll need to do when running our application is to sign
 If you have faced any errors please refer to the end of this wiki page to remedy the issue
 
 # Navigating the Application
+## Creating a post
 [To be done]
 
