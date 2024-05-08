@@ -16,4 +16,7 @@ If you have faced any errors please refer to the end of this wiki page to remedy
 Once you have navigated to the screen to create a public post, you simply need to enter anything in the text box. Once you have entered what you want to share, you hit the "Post" button at the bottom which shares it publicly.
 
 ## Viewing yours and others posts
+### Navigating to view posts using two methods
+1. From the screen you created a post on, you can click on the "View Posts" tab on the bottom.
+2. If you just logged in, you can click on the view posts button on the homepage.
 
