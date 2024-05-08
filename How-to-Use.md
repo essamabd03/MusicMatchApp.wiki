@@ -16,6 +16,7 @@ If you have faced any errors please refer to the end of this wiki page to remedy
 
 ### Inputting the post and uploading it
 Once you have navigated to the screen to create a public post, you simply need to enter anything in the text box. Once you have entered what you want to share, you hit the "Post" button at the bottom which shares it publicly.
+![post](https://github.com/essamabd03/MusicMatchApp/assets/98487278/b5b32c99-8327-4da0-9de1-890397d2b4d3)
 
 ## Viewing yours and others posts
 ### Navigating to view posts using two methods
