@@ -33,3 +33,12 @@ Once you get to the social screen, it will present you with the posts made by ot
 
 ## Viewing and Editing Profile
 Getting to the profile page is simple. Once logged in, navigate to the tab at the bottom and click on profile. This will bring you to the page that will allow you to view and edit your profile.
+
+![profile](https://github.com/essamabd03/MusicMatchApp/assets/98487278/8d350883-e84e-4b2e-818f-a5554fdbe4a8)
+
+## The different aspects of your profile
+* Name
+* Banner image
+* Profile image
+* Bio
+* Favorite Song
