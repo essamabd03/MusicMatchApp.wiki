@@ -12,5 +12,6 @@ If you have faced any errors please refer to the end of this wiki page to remedy
 ### There are two ways of accessing the page to create a post
 1. Once logged in, you will be sent to the homepage. From here, you can click on the share button.
 2. After logging in, you can click on social tab at the bottom.
-[To be done]
+### Inputting the post and uploading it
+Once you have navigated to the screen to create a public post, you simply need to enter anything in the text box.
 
