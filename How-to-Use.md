@@ -26,3 +26,4 @@ Once you have navigated to the screen to create a public post, you simply need t
 
 ### Looking through posts
 Once you get to the social screen, it will present you with the posts made by other users and yours. If no posts were made, nothing will appear. If there is more than one post, you can use the previous and next buttons to look through them.
+![view2](https://github.com/essamabd03/MusicMatchApp/assets/98487278/7ac1d92c-8728-47a6-81b4-d3c77fa86b67)
