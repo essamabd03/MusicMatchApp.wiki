@@ -12,6 +12,7 @@ If you have faced any errors please refer to the end of this wiki page to remedy
 ### There are two ways of accessing the page to create a post
 1. Once logged in, you will be sent to the homepage. From here, you can click on the share button.
 2. After logging in, you can click on social tab at the bottom.
+
 ![homepage1](https://github.com/essamabd03/MusicMatchApp/assets/98487278/c78ad5a1-c8e6-47f5-bba7-c610617ac46b)
 
 ### Inputting the post and uploading it
@@ -22,8 +23,10 @@ Once you have navigated to the screen to create a public post, you simply need t
 ### Navigating to view posts using two methods
 1. From the screen you created a post on, you can click on the "View Posts" tab on the bottom.
 2. If you just logged in, you can click on the view posts button on the homepage.
+
 ![view1](https://github.com/essamabd03/MusicMatchApp/assets/98487278/ee42ba22-1205-4c16-8565-7978b414a1ac)
 
 ### Looking through posts
 Once you get to the social screen, it will present you with the posts made by other users and yours. If no posts were made, nothing will appear. If there is more than one post, you can use the previous and next buttons to look through them.
+
 ![view2](https://github.com/essamabd03/MusicMatchApp/assets/98487278/7ac1d92c-8728-47a6-81b4-d3c77fa86b67)
