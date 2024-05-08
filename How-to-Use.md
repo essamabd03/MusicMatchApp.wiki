@@ -9,5 +9,8 @@ If you have faced any errors please refer to the end of this wiki page to remedy
 
 # Navigating the Application
 ## Creating a post
+###There are several ways of accessing the page to create a post.
+1. Once logged in, you will be sent to the homepage. From here, you can click on the share button.
+2. After logging in, you can click on social tab at the bottom.
 [To be done]
 
